@@ -2,6 +2,8 @@
 
 Source for https://dpengineering.github.io/softdev-training/. Every push to main rebuilds and deploys the site through GitHub Actions. It can take a few minutes to show up.
 
+The [Edit These Docs](https://dpengineering.github.io/softdev-training/edit_these_docs.html) page has the full steps, including how to install Ruby.
+
 ## Add a page
 
 1. Make a .md file in the folder it belongs in (for example deploying_pi/).
@@ -62,11 +64,11 @@ Never put Wi-Fi passwords in these docs. This site is public.
 
 ## Preview locally (optional)
 
-Needs Ruby 3.1 or 3.2 (CI uses 3.1). Jekyll 4.3.2 crashes on Ruby 3.3 and newer.
+Needs the Ruby version in .ruby-version, which CI also uses.
 
 ```bash
 bundle install
-bundle exec jekyll serve
+bundle exec jekyll serve --livereload
 ```
 
 Then open http://localhost:4000. If bundle install says your platform isn't in the lockfile, run the bundle lock --add-platform command it prints.
