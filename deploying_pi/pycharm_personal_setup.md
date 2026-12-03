@@ -5,7 +5,7 @@ nav_order: 16
 
 # PyCharm Setup on Your Own Computer
 
-<!-- Video: embed the YouTube walkthrough here when it is uploaded. -->
+<iframe width="720" height="405" src="https://www.youtube.com/embed/34kylFUKecc?start=215" frameborder="0" allowfullscreen></iframe>
 
 This page sets up PyCharm so that the Run button runs your code on a Raspberry Pi. PyCharm keeps the code on your computer. When you save, it copies the code to the Pi. When you click Run, the Pi runs it with its own Python and hardware.
 
