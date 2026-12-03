@@ -7,6 +7,9 @@ nav_order: 15
 
 This guide walks you through configuring **PyCharm Professional** on Windows to connect to a Raspberry Pi over SSH, sync your local project files, and execute Python code remotely on the Pi.
 
+{: .note }
+This page is for the DPEA workstations. On your own computer, use [PyCharm Setup on Your Own Computer](pycharm_personal_setup.html).
+
 ## Prerequisites
 
 * **PyCharm Professional Edition** installed on your Windows machine (Remote SSH deployment is a Pro feature).
