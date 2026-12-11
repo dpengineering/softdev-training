@@ -8,7 +8,7 @@ The [Edit These Docs](https://dpengineering.github.io/softdev-training/edit_thes
 
 Every page, image and file on the site is in docs/. Everything at the top level (_config.yml, Gemfile, .github/) is build setup.
 
-.github/CODEOWNERS sets who must approve a PR. A member of Mechatronics Programmers or MechatronicsAdmin can approve changes in docs/. Only MechatronicsAdmin can approve changes anywhere else.
+.github/CODEOWNERS sets who must approve a PR. Mechatronics Programmers approve changes in docs/. MechatronicsAdmin approves changes anywhere else.
 
 ## Add a page
 

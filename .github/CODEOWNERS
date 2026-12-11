@@ -1,5 +1,5 @@
 # MechatronicsAdmin owns everything by default.
 * @dpengineering/mechatronicsadmin
 
-# The docs site: every page, image and file in it. The last matching line wins, so admins are listed here too.
-/docs/ @dpengineering/mechatronicsadmin @dpengineering/mechatronics-programmers
+# The docs site: every page, image and file in it.
+/docs/ @dpengineering/mechatronics-programmers
