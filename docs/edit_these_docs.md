@@ -29,7 +29,7 @@ This site is public. Never put passwords, Wi-Fi passwords, or keys in these docs
 
 ## 2. Add a page
 
-1. Make a .md file in the folder it belongs in. For example, Pi pages go in deploying_pi/.
+1. Make a .md file in the docs/ folder of the repo, in the folder it belongs in. For example, Pi pages go in docs/deploying_pi/.
 2. Start the file with front matter. Only title is required:
 
    ```yaml
@@ -65,7 +65,7 @@ nav_order: 1
 
 ### Link to another page
 
-Link to the .html name of the page, not the .md name. From deploying_pi/run_at_startup.md, a link to the SD card page is:
+Link to the .html name of the page, not the .md name. From docs/deploying_pi/run_at_startup.md, a link to the SD card page is:
 
 ```markdown
 [Flash the SD Card](flash_sd_card.html)
@@ -73,7 +73,7 @@ Link to the .html name of the page, not the .md name. From deploying_pi/run_at_s
 
 ### Add images and videos
 
-Put images in assets/Images/. Link to them with a path that starts from the page. From a page that is one folder deep:
+Put images in docs/assets/Images/. Link to them with a path that starts from the page. From a page that is one folder deep:
 
 ```markdown
 ![Deploy keys page](../assets/Images/deploy-keys.png)
@@ -166,4 +166,4 @@ If you change _config.yml, stop the server and start it again. Jekyll reads that
 
 2. Open a pull request on GitHub.
 3. Wait for the CI check to pass. It builds the site and fails if the build breaks.
-4. Ask a mentor to review the pull request. When it merges, the site updates.
+4. GitHub asks Mechatronics Programmers and MechatronicsAdmin to review the pull request. When a member of either team approves it and it merges, the site updates.
