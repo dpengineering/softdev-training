@@ -4,9 +4,15 @@ Source for https://dpengineering.github.io/softdev-training/. Every push to main
 
 The [Edit These Docs](https://dpengineering.github.io/softdev-training/edit_these_docs.html) page has the full steps, including how to install Ruby.
 
+## Where things live
+
+Every page, image and file on the site is in docs/. Everything at the top level (_config.yml, Gemfile, .github/) is build setup.
+
+.github/CODEOWNERS sets who must approve a PR. A member of Mechatronics Programmers or MechatronicsAdmin can approve changes in docs/. Only MechatronicsAdmin can approve changes anywhere else.
+
 ## Add a page
 
-1. Make a .md file in the folder it belongs in (for example deploying_pi/).
+1. Make a .md file in docs/, in the folder it belongs in (for example docs/deploying_pi/).
 2. Start it with front matter. Only title is required:
 
    ```yaml
@@ -41,7 +47,7 @@ nav_order: 1
 
 ## Images and videos
 
-Put images in assets/Images/ and link them relative to the page. From a page one folder deep:
+Put images in docs/assets/Images/ and link them relative to the page. From a page one folder deep:
 
 ```markdown
 ![Deploy keys page](../assets/Images/deploy-keys.png)

@@ -5,6 +5,9 @@ theme: just-the-docs
 url: https://dpengineering.github.io/softdev-training/
 enable_copy_code_button: true
 
+# Every page, image and file on the site lives in docs/. The build tooling stays at the top of the repo.
+source: docs
+
 
 callouts:
   note:
