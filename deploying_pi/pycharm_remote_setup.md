@@ -91,9 +91,9 @@ Ensure your project folder is located on your **My Desktop (`M:\`)** network dri
 
 2. In the file explorer, navigate to **This PC** on the left sidebar and select **My Desktop (`M:`)**.
 
-3. Select your project folder (e.g., `DPEA_DPI-dpealings`) and click **OK**.
+3. Select your project folder (e.g., `dpealings`) and click **OK**.
 
-4. Confirm that the path at the top of the Project panel (top left) starts with `M:\` (e.g., `M:\DPEA_DPI-dpealings`).
+4. Confirm that the path at the top of the Project panel (top left) starts with `M:\` (e.g., `M:\dpealings`).
 
 ## Step 5: Configure the Remote SSH Python Interpreter
 
@@ -152,7 +152,7 @@ PyCharm will now create the virtual environment and automatically upload your lo
 3. Check the **Run** console output at the bottom of the screen. The top line should confirm execution via SSH on the Pi and look something like:
 
    ```
-   ssh://pi@10.107.200.31:22/home/pi/.virtualenvs/DPEA_DPI-dpealings/bin/python -u /home/pi/training-pi/dpealings/run.py
+   ssh://pi@10.107.200.31:22/home/pi/.virtualenvs/dpealings/bin/python -u /home/pi/training-pi/dpealings/run.py
    
    ```
 
