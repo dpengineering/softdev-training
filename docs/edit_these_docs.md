@@ -166,4 +166,4 @@ If you change _config.yml, stop the server and start it again. Jekyll reads that
 
 2. Open a pull request on GitHub.
 3. Wait for the CI check to pass. It builds the site and fails if the build breaks.
-4. GitHub asks Mechatronics Programmers and MechatronicsAdmin to review the pull request. When a member of either team approves it and it merges, the site updates.
+4. GitHub asks the Mechatronics Programmers team to review the pull request. When one of them approves it and it merges, the site updates.
