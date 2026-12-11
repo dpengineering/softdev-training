@@ -9,7 +9,10 @@ nav_order: 16
 
 This page sets up PyCharm so that the Run button runs your code on a Raspberry Pi. PyCharm keeps the code on your computer. When you save, it copies the code to the Pi. When you click Run, the Pi runs it with its own Python and hardware.
 
-Use this setup for any project that must run on the Pi, for example DPEAlings or an exhibit.
+Use this setup for any project that must run on the Pi, for example [DPEAlings](https://github.com/dpengineering/dpealings) or an exhibit.
+
+{: .note }
+The video and the screenshots show DPEAlings as a folder in the DPEA_DPi repo. DPEAlings now has its own repo. Where they show DPEA_DPi, use dpealings.
 
 {: .warning }
 This page is for your own computer. It does not work on the DPEA workstations. On a workstation, use [PyCharm Remote Development Setup](pycharm_remote_setup.html).
@@ -18,7 +21,7 @@ This page is for your own computer. It does not work on the DPEA workstations. O
 
 - PyCharm Professional, a Pro trial, or a student license. Remote interpreters over SSH are a Pro feature. VS Code can do the same thing with its Remote SSH extension.
 - A Pi that runs the DPEA image. See [Flash the SD Card](flash_sd_card.html).
-- Your project open in PyCharm. The examples on this page use the DPEA_DPi repo.
+- Your project open in PyCharm. The examples on this page use the [dpealings](https://github.com/dpengineering/dpealings) repo.
 - The Pi password, or an SSH key that is already on the Pi. Ask a mentor for the password.
 
 ## 1. Find the Pi's address
@@ -42,12 +45,12 @@ The interpreter tells PyCharm which Python runs your code. You want the Python o
 5. Click **Next**. If PyCharm asks for a password, type the Pi password.
 6. Wait for PyCharm to connect and inspect the Pi. Click **Next** after each step finishes.
 7. On the last step, select **Generate new** and set **Type** to **uv**. Leave **Python version** at **Default**.
-8. Change **Location** to a folder next to where your code goes on the Pi. For DPEA_DPi, use /home/pi/src/DPEA_DPi/.venv.
+8. Change **Location** to a folder next to where your code goes on the Pi. For dpealings, use /home/pi/src/dpealings/.venv.
 
    ![uv environment on the Pi](../assets/Images/PyCharmUvEnvironment.png)
 
    {: .note }
-   The video uses /home/pi/src/DPEA_DPi with no .venv on the end. Add .venv so that uv run and PyCharm use the same environment.
+   The video uses a folder with no .venv on the end. Add .venv so that uv run and PyCharm use the same environment.
 
 9. Click **Create**. PyCharm makes the environment and installs the dependencies. This can take a few minutes.
 10. Click **OK** to close Settings.
@@ -67,7 +70,7 @@ The deployment settings tell PyCharm where your code goes on the Pi.
 1. Open Settings and go to **Build, Execution, Deployment > Deployment**.
 2. Select the server for your Pi. On the **Connection** tab, make sure **SSH configuration** is the one from step 3.
 3. Open the **Mappings** tab. **Local path** is your project folder.
-4. PyCharm sets **Deployment path** to a folder in /tmp. The Pi deletes /tmp when it restarts, so change it. Click the folder icon and choose /home/pi/src/DPEA_DPi.
+4. PyCharm sets **Deployment path** to a folder in /tmp. The Pi deletes /tmp when it restarts, so change it. Click the folder icon and choose /home/pi/src/dpealings.
 
    ![Deployment path on the Pi](../assets/Images/PyCharmDeploymentMappings.png)
 
@@ -92,7 +95,7 @@ A run configuration lets you click Run instead of typing a command on the Pi.
    - **Interpreter:** the SSH interpreter from step 2
    - **Script:** dpealings/run.py in your local project
    - **Working directory:** your local project folder
-   - **Path mappings:** your local project folder mapped to /home/pi/src/DPEA_DPi
+   - **Path mappings:** your local project folder mapped to /home/pi/src/dpealings
 4. Click **Modify options** and turn on **Run with uv run**.
 
    ![Run configuration](../assets/Images/PyCharmRunConfiguration.png)
