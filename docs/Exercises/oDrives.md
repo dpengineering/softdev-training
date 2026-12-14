@@ -4,7 +4,7 @@ layout: default
 nav_order: 11
 ---
 # ODrive
-![alt text](../assets/Images/odrive.jpg)
+![alt text](images/odrive.jpg)
 
 | Don't @ me for the lighting Joey |
 

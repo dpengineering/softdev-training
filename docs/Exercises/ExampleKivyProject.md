@@ -35,7 +35,7 @@ Take a break! Smell the roses! You got this.
 5. Add another image button that'll transition to the past screen. 
 
 Here is a GIF depicting what your UI should look like thus far: 
-![test gif](/assets/Animation/test.gif)
+![test gif](images/test.gif)
 
 6. Make an _animated_ image button that opens up a new Screen.
 
@@ -72,7 +72,7 @@ Try it for yourself! Create a new DPEA button which runs a function "waiting" wh
 
 Note that this works because Kivy is operating in what is essentially a massive "while(True)" loop called the event loop. This is shown below: 
 
-![alt text](../assets/Images/mainloop.png)
+![alt text](images/mainloop.png)
 
 As mentioned earlier, *Event Dispatchers* allow you to inject some code and inputs into the main loop and achieve the same effect as a sleep, just without stalling the thread. In a majority of scenarios, you should absolutely be using an Event Dispatcher, as they are the built-in solution from Kivy themselves and should be treated as such.
 
@@ -84,11 +84,11 @@ I'm not going to go over concrete code examples because this, once again, is onl
 
 Let's go over an example. Say you want to run your motors or even sleep while updating the GUI. We run into an issue, which is likely what you saw with the waiting function from above: a blocking process stalls out the rest of the functions in your sequential queue. 
 
-![img](../assets/Images/queue1.png)
+![img](images/queue1.png)
 
 What threading allows you do to is, from an abstracted perspective, create an entirely new queue: this is run tangentially, but shares data with the other queue. 
 
-![img](../assets/Images/queue2.png)
+![img](images/queue2.png)
 
 Tests^ 
 

@@ -47,11 +47,13 @@ nav_order: 1
 
 ## Images and videos
 
-Put images in docs/assets/Images/ and link them relative to the page. From a page one folder deep:
+Put an image in the images folder next to the page that uses it, for example docs/deploying_pi/images/. Link to it relative to the page:
 
 ```markdown
-![Deploy keys page](../assets/Images/deploy-keys.png)
+![Deploy keys page](images/deploy-keys.png)
 ```
+
+Files for the whole site, like the logo, go in docs/assets/.
 
 Embed a YouTube video with its embed URL:
 

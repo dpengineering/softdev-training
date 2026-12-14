@@ -42,14 +42,14 @@ The interpreter tells PyCharm which Python runs your code. You want the Python o
 3. Click **Add Interpreter**, then choose **On SSH**.
 4. Select **New**. Type the Pi's address in **Host** and pi in **Username**. Leave **Port** at 22.
 
-   ![SSH host and username](../assets/Images/PyCharmSSHHost.png)
+   ![SSH host and username](images/PyCharmSSHHost.png)
 
 5. Click **Next**. If PyCharm asks for a password, type the Pi password.
 6. Wait for PyCharm to connect and inspect the Pi. Click **Next** after each step finishes.
 7. On the last step, select **Generate new** and set **Type** to **uv**. Leave **Python version** at **Default**.
 8. Change **Location** to a folder next to where your code goes on the Pi. For dpealings, use /home/pi/src/dpealings/.venv.
 
-   ![uv environment on the Pi](../assets/Images/PyCharmUvEnvironment.png)
+   ![uv environment on the Pi](images/PyCharmUvEnvironment.png)
 
    {: .note }
    The video uses a folder with no .venv on the end. Add .venv so that uv run and PyCharm use the same environment.
@@ -74,7 +74,7 @@ The deployment settings tell PyCharm where your code goes on the Pi.
 3. Open the **Mappings** tab. **Local path** is your project folder.
 4. PyCharm sets **Deployment path** to a folder in /tmp. The Pi deletes /tmp when it restarts, so change it. Click the folder icon and choose /home/pi/src/dpealings.
 
-   ![Deployment path on the Pi](../assets/Images/PyCharmDeploymentMappings.png)
+   ![Deployment path on the Pi](images/PyCharmDeploymentMappings.png)
 
 5. Open the **Excluded Paths** tab. Click **Add excluded path** and choose your local .venv folder. Your computer's environment does not work on the Pi, and it is slow to upload.
 6. Click **OK**.
@@ -100,7 +100,7 @@ A run configuration lets you click Run instead of typing a command on the Pi.
    - **Path mappings:** your local project folder mapped to /home/pi/src/dpealings
 4. Click **Modify options** and turn on **Run with uv run**.
 
-   ![Run configuration](../assets/Images/PyCharmRunConfiguration.png)
+   ![Run configuration](images/PyCharmRunConfiguration.png)
 
 5. Click **Apply**, then **OK**.
 

@@ -54,8 +54,8 @@ The file without .pub is the private key and should never leave the Pi.
 4. Leave Allow write access unchecked so the key stays read-only.
 5. Click Add key.
 
-![Settings Page](../assets/Images/SettingsPage.png)
-![Deploy Key Page](../assets/Images/DeployKeyPage.png)
+![Settings Page](images/SettingsPage.png)
+![Deploy Key Page](images/DeployKeyPage.png)
 
 
 ## 4. Test the connection
