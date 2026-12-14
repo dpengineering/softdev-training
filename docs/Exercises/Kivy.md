@@ -23,7 +23,7 @@ Note that these guides do contain slightly different pieces of information. This
 
 Create a file named main.py. The easiest way to do so is to right click your project folder name -> new -> define a new python file. This is shown below:
 
-![creating new file](images/creatingNewFile.webm)
+<video src="images/creatingNewFile.webm" width="720" autoplay loop muted playsinline controls></video>
 
 
 Let's begin by importing some utilities.
