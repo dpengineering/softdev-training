@@ -26,12 +26,13 @@ This page does not use the Remote - SSH extension. That extension keeps the code
 
 - [VS Code](https://code.visualstudio.com/) with the Python extension from Microsoft.
 - A Pi that runs the DPEA image. See [Flash the SD Card](../deploying_pi/flash_sd_card.html).
+- A connection to the Pi. With an Ethernet cable, do [Set Your Ethernet IP Address](ethernet_ip.html) before you start this page. With Wi-Fi, skip that page.
 - Your project open in VS Code. Use **File > Open Folder** and choose the top folder of the repo. The examples on this page use the [dpealings](https://github.com/dpengineering/dpealings) repo.
 - The Pi password. Ask a mentor for the password.
 
 ## 1. Find the Pi's address
 
-- **Ethernet cable:** If your computer connects to the Pi with a cable, the address is always 172.17.21.2. First do [Set Your Ethernet IP Address](ethernet_ip.html).
+- **Ethernet cable:** If your computer connects to the Pi with a cable, the address is always 172.17.21.2.
 - **Wi-Fi:** The address is different for each Pi. Find it on the Pi dashboard, as shown in [Find Your Raspberry Pi's IP Address](../deploying_pi/pycharm_remote_setup.html#step-2-find-your-raspberry-pis-ip-address). If you cannot find it, ask a mentor or another student.
 
 The username is always pi.
