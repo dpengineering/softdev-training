@@ -6,9 +6,7 @@ nav_order: 4
 
 # VS Code Setup on Your Own Computer
 
-<!-- Video: put the YouTube embed here when it is recorded.
-<iframe width="720" height="405" src="https://www.youtube.com/embed/VIDEO_ID" frameborder="0" allowfullscreen></iframe>
--->
+<iframe width="720" height="405" src="https://www.youtube.com/embed/tE2cVbgEUyg" frameborder="0" allowfullscreen></iframe>
 
 This page sets up VS Code so that the Run button runs your code on a Raspberry Pi. VS Code keeps the code on your computer. When you save a file, VS Code copies it to the Pi. When you click Run, the Pi runs the code with its own Python and hardware.
 
