@@ -22,12 +22,13 @@ This page is for your own computer. It does not work on the DPEA workstations. O
 
 - PyCharm Professional, a Pro trial, or a student license. Remote interpreters over SSH are a Pro feature. If you do not have Pro, use [VS Code Setup on Your Own Computer](../setup/vscode_personal_setup.html).
 - A Pi that runs the DPEA image. See [Flash the SD Card](flash_sd_card.html).
+- A connection to the Pi. With an Ethernet cable, do [Set Your Ethernet IP Address](../setup/ethernet_ip.html) before you start this page. With Wi-Fi, skip that page.
 - Your project open in PyCharm. The examples on this page use the [dpealings](https://github.com/dpengineering/dpealings) repo.
 - The Pi password, or an SSH key that is already on the Pi. Ask a mentor for the password.
 
 ## 1. Find the Pi's address
 
-- **Ethernet cable:** If your computer connects to the Pi with a cable, the host is always 172.17.21.2. First do [Set Your Ethernet IP Address](../setup/ethernet_ip.html).
+- **Ethernet cable:** If your computer connects to the Pi with a cable, the host is always 172.17.21.2.
 - **Wi-Fi:** The address is different for each Pi. Find it on the Pi dashboard, as shown in [Find Your Raspberry Pi's IP Address](pycharm_remote_setup.html#step-2-find-your-raspberry-pis-ip-address). If you cannot find it, ask a mentor or another student.
 
 The username is always pi.
