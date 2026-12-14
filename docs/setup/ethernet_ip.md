@@ -10,16 +10,13 @@ Every Pi that runs the DPEA image has the address 172.17.21.2 on its Ethernet po
 
 This page gives the Ethernet port of your computer the address 172.17.21.1. Your Wi-Fi does not change, so the internet still works.
 
-{: .warning }
-This page is for your own computer. Do not change the network settings of a DPEA workstation.
-
 ## The values
 
 | Setting | Value |
 |:--|:--|
 | IP address | 172.17.21.1 |
 | Subnet mask | 255.255.252.0 |
-| Subnet prefix length (some Windows versions ask for this, not the mask) | 22 |
+| Prefix length (the same mask in short form) | 22 |
 | Router or gateway | Leave empty |
 | DNS | Leave empty |
 
@@ -57,29 +54,32 @@ This page is for your own computer. Do not change the network settings of a DPEA
 9. Leave **Gateway** and **Preferred DNS** empty.
 10. Click **Save**.
 
-## Windows 10
+## Linux
+
+These steps use nmcli, the command line tool of NetworkManager. Most desktop versions of Linux have it.
 
 1. Connect the Ethernet cable from your computer to the Pi.
-2. Press Win + I to open **Settings**.
-3. Click **Network & Internet**, then click **Ethernet**.
-4. Click the name of the connection.
-5. Below **IP settings**, click **Edit**.
-6. Change **Automatic (DHCP)** to **Manual**.
-7. Turn on **IPv4**.
-8. Type 172.17.21.1 in **IP address** and 22 in **Subnet prefix length**.
-9. Leave **Gateway** and **Preferred DNS** empty.
-10. Click **Save**.
+2. Open a terminal and list the network devices:
 
-## If Windows Settings does not save
+   ```bash
+   nmcli device status
+   ```
 
-Some Windows versions do not save a manual address that has no gateway. Use the Control Panel.
+3. Find the row with the type ethernet. Its first column is the device name, for example enp3s0 or eth0.
+4. Make a connection with the manual address. Type your device name in place of enp3s0:
 
-1. Press Win + R, type ncpa.cpl, and press Enter.
-2. Right-click the Ethernet adapter and choose **Properties**.
-3. Select **Internet Protocol Version 4 (TCP/IPv4)** and click **Properties**.
-4. Select **Use the following IP address**.
-5. Type 172.17.21.1 in **IP address** and 255.255.252.0 in **Subnet mask**. Leave **Default gateway** empty.
-6. Click **OK**, then click **Close**.
+   ```bash
+   nmcli connection add type ethernet ifname enp3s0 con-name dpea-pi ipv4.method manual ipv4.addresses 172.17.21.1/22
+   ```
+
+5. Turn on the connection:
+
+   ```bash
+   nmcli connection up dpea-pi
+   ```
+
+{: .note }
+If your computer does not have nmcli, run `sudo ip addr add 172.17.21.1/22 dev enp3s0` with your device name. This address only stays until you restart the computer.
 
 ## Check the connection
 
@@ -91,7 +91,7 @@ Some Windows versions do not save a manual address that has no gateway. Use the 
    ping 172.17.21.2
    ```
 
-4. Look for replies that show a time, for example time=1.8 ms. On macOS, press Ctrl + C to stop the ping.
+4. Look for replies that show a time, for example time=1.8 ms. On macOS and Linux, press Ctrl + C to stop the ping.
 
 If you see Request timed out or no replies, check the cable and the values. Make sure that you changed the adapter that the cable connects to.
 
@@ -101,3 +101,4 @@ The manual address stays on that port or adapter. To use the port on a normal ne
 
 - **macOS:** Set **Configure IPv4** to **Using DHCP**.
 - **Windows:** Set **IP assignment** to **Automatic (DHCP)**.
+- **Linux:** Run `nmcli connection delete dpea-pi`.
