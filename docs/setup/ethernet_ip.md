@@ -36,7 +36,7 @@ This page gives the Ethernet port of your computer the address 172.17.21.1. Your
 ## Windows 11
 
 1. Connect the Ethernet cable from your computer to the Pi. If your computer has no Ethernet port, use a USB Ethernet adapter.
-2. Press Win + I to open **Settings**.
+2. Open **Settings**.
 3. Click **Network & internet**, then click **Ethernet**. If you see more than one Ethernet adapter, click the one that connects to the Pi.
 4. Find **IP assignment** and click **Edit**.
 5. Change **Automatic (DHCP)** to **Manual**.

@@ -66,16 +66,13 @@ This step makes sure that your computer can reach the Pi. It also makes the fold
 
 The SFTP extension copies your files to the Pi.
 
-1. Open the Extensions panel. On macOS, press Cmd + Shift + X. On Windows, press Ctrl + Shift + X.
+1. Open the Extensions panel.
 2. Search for SFTP.
 3. Install the extension named SFTP from the publisher Natizyskunk.
 
-{: .note }
-More than one extension has the name SFTP. Make sure that the publisher is Natizyskunk.
-
 ## 4. Tell the extension where your code goes
 
-1. Open the Command Palette. On macOS, press Cmd + Shift + P. On Windows, press Ctrl + Shift + P.
+1. Open the Command Palette.
 2. Type SFTP: Config and press Enter. The extension makes the file .vscode/sftp.json in your project and opens it.
 3. Replace everything in the file with this:
 
@@ -92,14 +89,8 @@ More than one extension has the name SFTP. Make sure that the publisher is Natiz
    }
    ```
 
-4. Save the file.
-
-| Setting | What it does |
-|:--|:--|
-| host | The address of the Pi. |
-| remotePath | The folder on the Pi that gets your code. Use the folder from step 2. Do not use /tmp. The Pi deletes /tmp when it restarts. |
-| uploadOnSave | Copies a file to the Pi each time you save it. |
-| ignore | Files and folders that stay on your computer. The .venv folder of your computer does not work on the Pi, and it is slow to upload. |
+4. Change remotePath to the folder from step 2.
+5. Save the file.
 
 ## 5. Upload the code
 
@@ -135,28 +126,20 @@ A launch configuration lets you click Run instead of typing a command on the Pi.
    }
    ```
 
-3. Save the file.
-
-The command has three parts:
-
-| Part | What it does |
-|:--|:--|
-| ssh -t pi@172.17.21.2 | Connects to the Pi. |
-| cd /home/pi/src/dpealings | Goes to the folder from step 4. |
-| uv run dpealings/run.py | Runs the script with the Python environment of the project. |
-
-To run a different script, change dpealings/run.py. The path starts from the project folder.
+3. In the command, change /home/pi/src/dpealings to the folder from step 2.
+4. To run a different script, change dpealings/run.py. The path starts from the project folder.
+5. Save the file.
 
 {: .tip }
 A program with a window, for example a Kivy app, must know which screen to use. Put DISPLAY=:0 before uv run: `DISPLAY=:0 uv run main.py`. The window then opens on the screen of the Pi.
 
 ## 7. Run it
 
-1. Press F5. You can also open the **Run and Debug** panel, choose **Run on Pi**, and click the green arrow.
+1. Open the **Run and Debug** panel, choose **Run on Pi**, and click the green arrow.
 2. Type the Pi password in the terminal and press Enter.
 3. Read the output in the terminal. The first run is slow, because uv makes the Python environment on the Pi.
 4. To stop the program, click in the terminal and press Ctrl + C.
-5. If an exercise fails its check, fix the file and save it. The extension uploads the change. Press F5 again.
+5. If an exercise fails its check, fix the file and save it. The extension uploads the change. Click the green arrow again.
 
 ## 8. Stop the password prompts (optional)
 
@@ -176,11 +159,7 @@ With an SSH key, the Pi does not ask for the password on each upload and each ru
    ssh-copy-id pi@172.17.21.2
    ```
 
-   On Windows, in PowerShell:
-
-   ```powershell
-   type $env:USERPROFILE\.ssh\id_ed25519.pub | ssh pi@172.17.21.2 "mkdir -p ~/.ssh && cat >> ~/.ssh/authorized_keys"
-   ```
+   On Windows, paste the contents of the file .ssh\id_ed25519.pub in your user folder into the file ~/.ssh/authorized_keys on the Pi.
 
 3. In .vscode/sftp.json, add this line below the username line:
 
@@ -188,7 +167,7 @@ With an SSH key, the Pi does not ask for the password on each upload and each ru
    "privateKeyPath": "~/.ssh/id_ed25519",
    ```
 
-4. Save the file and press F5. The Pi does not ask for the password.
+4. Save the file and run the code again. The Pi does not ask for the password.
 
 The key only works on the Pi that you copied it to. Do step 2 again for each new Pi.
 
@@ -219,7 +198,7 @@ The files in .vscode hold settings for your computer and your Pi. Do not commit 
    .vscode/
    ```
 
-## If something goes wrong
+## Troubleshooting
 
 | What you see | What to do |
 |:--|:--|
