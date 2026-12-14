@@ -26,20 +26,12 @@ This page gives the Ethernet port of your computer the address 172.17.21.1. Your
 2. Open the Apple menu and choose **System Settings**.
 3. Click **Network**.
 4. Click the Ethernet service. An adapter can have a different name, for example USB 10/100/1000 LAN.
-
-   <!-- Screenshot: the Network list with the Ethernet service selected.
-   ![Network settings on macOS](../assets/Images/MacNetworkEthernet.png)
-   -->
-
 5. Click **Details**, then click **TCP/IP**.
 6. Set **Configure IPv4** to **Manually**.
 7. Type 172.17.21.1 in **IP address** and 255.255.252.0 in **Subnet mask**. Leave **Router** empty.
+8. Click **OK**. The Ethernet service now shows the manual address.
 
-   <!-- Screenshot: the TCP/IP tab with the values typed in.
-   ![Manual IP address on macOS](../assets/Images/MacEthernetManualIP.png)
-   -->
-
-8. Click **OK**.
+   ![The Ethernet service on macOS with the manual address](images/MacOSNetwork.png)
 
 ## Windows 11
 

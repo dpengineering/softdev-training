@@ -84,43 +84,43 @@ Plug in the SD card. Imager walks you through a few steps. Click Next after each
 
 **Device:** the list is empty for the DPEA image, so there's nothing to pick. Click Next.
 
-![Device step](../assets/Images/DeviceSelection.png)
+![Device step](images/DeviceSelection.png)
 
 **OS:** choose DPEA Pi.
 
-![OS step with DPEA Pi](../assets/Images/OSSelection.png)
+![OS step with DPEA Pi](images/OSSelection.png)
 
 **Storage:** choose the SD card. Check that its size matches the card, and leave Exclude system drives checked so you can't erase your computer's drive.
 
-![Storage step](../assets/Images/StorageDevice.png)
+![Storage step](images/StorageDevice.png)
 
 ### Customisation
 
 **Hostname:** a name for this Pi using only letters, numbers, and hyphens, like newtons-cradle.
 
-![Hostname step](../assets/Images/HostnameSettings.png)
+![Hostname step](images/HostnameSettings.png)
 
 **Localisation:** set Time zone to America/Los_Angeles and Keyboard layout to us.
 
-![Localisation step](../assets/Images/LocalisationSettings.png)
+![Localisation step](images/LocalisationSettings.png)
 
 **User:** the username and password you'll log in with. The exhibit's services run as this user.
 
-![User step](../assets/Images/UsernameSettings.png)
+![User step](images/UsernameSettings.png)
 
 **Wi-Fi:** choose Secure network and enter the network the Pi will use, like DPEA. Ask an instructor for the password.
 
-![Wi-Fi step](../assets/Images/WiFiSettings.png)
+![Wi-Fi step](images/WiFiSettings.png)
 
 **Remote access:** turn on Enable SSH and keep Use password authentication, so you can work on the Pi from your laptop.
 
-![Remote access step](../assets/Images/SSHSettings.png)
+![Remote access step](images/SSHSettings.png)
 
 ### Writing
 
 Check the summary and click Write, then I understand, erase and write. Enter your computer's password if it asks. Writing and verifying take a few minutes. Wait until Imager says it's done before taking out the card.
 
-![Write image summary](../assets/Images/WriteImageConfirmation.png)
+![Write image summary](images/WriteImageConfirmation.png)
 
 ## 4. Boot the Pi
 

@@ -19,7 +19,7 @@ callouts:
   warning:
     title: Warning!
     color: red
-logo: "assets/Images/engineeringGear.png"
+logo: "assets/engineeringGear.png"
 favicon_ico: "/engineeringGear.ico"
 
 defaults:

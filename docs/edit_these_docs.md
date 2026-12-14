@@ -73,11 +73,15 @@ Link to the .html name of the page, not the .md name. From docs/deploying_pi/run
 
 ### Add images and videos
 
-Put images in docs/assets/Images/. Link to them with a path that starts from the page. From a page that is one folder deep:
+Put an image in the images folder next to the page that uses it. For example, an image for a page in docs/deploying_pi/ goes in docs/deploying_pi/images/. Videos and animations that you upload go in the same folder.
+
+Link to the image with a path that starts from the page:
 
 ```markdown
-![Deploy keys page](../assets/Images/deploy-keys.png)
+![Deploy keys page](images/deploy-keys.png)
 ```
+
+Files for the whole site, for example the logo, go in docs/assets/.
 
 To embed a YouTube video, use its embed URL. To start the video at a time, add ?start= and the number of seconds:
 
