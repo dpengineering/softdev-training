@@ -6,9 +6,7 @@ nav_order: 1
 
 # Set Your Ethernet IP Address
 
-Every Pi that runs the DPEA image has the address 172.17.21.2 on its Ethernet port. Your computer can only reach that address if its own Ethernet port has an address on the same network.
-
-This page gives the Ethernet port of your computer the address 172.17.21.1. Your Wi-Fi does not change, so the internet still works.
+This page gives the Ethernet port of your computer the address 172.17.21.1, so that it can reach a Pi at 172.17.21.2.
 
 ## The values
 
@@ -22,35 +20,32 @@ This page gives the Ethernet port of your computer the address 172.17.21.1. Your
 
 ## macOS
 
-1. Connect the Ethernet cable from your computer to the Pi. If your computer has no Ethernet port, use a USB Ethernet adapter.
+1. Connect your computer to the Pi via Ethernet.
 2. Open the Apple menu and choose **System Settings**.
 3. Click **Network**.
 4. Click the Ethernet service. An adapter can have a different name, for example USB 10/100/1000 LAN.
 5. Click **Details**, then click **TCP/IP**.
 6. Set **Configure IPv4** to **Manually**.
 7. Type 172.17.21.1 in **IP address** and 255.255.252.0 in **Subnet mask**. Leave **Router** empty.
-8. Click **OK**. The Ethernet service now shows the manual address.
+8. Click **OK**.
 
    ![The Ethernet service on macOS with the manual address](images/MacOSNetwork.png)
 
 ## Windows 11
 
-1. Connect the Ethernet cable from your computer to the Pi. If your computer has no Ethernet port, use a USB Ethernet adapter.
-2. Open **Settings**.
-3. Click **Network & internet**, then click **Ethernet**. If you see more than one Ethernet adapter, click the one that connects to the Pi.
-4. Find **IP assignment** and click **Edit**.
-5. Change **Automatic (DHCP)** to **Manual**.
-6. Turn on **IPv4**.
-7. Type 172.17.21.1 in **IP address**.
-8. Type 255.255.252.0 in **Subnet mask**. If the box has the name **Subnet prefix length**, type 22.
-9. Leave **Gateway** and **Preferred DNS** empty.
-10. Click **Save**.
+1. Connect your computer to the Pi via Ethernet.
+2. Open **Settings > Network & internet > Ethernet**.
+3. If you see more than one Ethernet adapter, click the one that connects to the Pi.
+4. Change **Automatic (DHCP)** to **Manual**.
+5. Turn on **IPv4**.
+6. Type 172.17.21.1 in **IP address**.
+7. Type 255.255.252.0 in **Subnet mask**. If the box has the name **Subnet prefix length**, type 22.
+8. Leave **Gateway** and **Preferred DNS** empty.
+9. Click **Save**.
 
 ## Linux
 
-These steps use nmcli, the command line tool of NetworkManager. Most desktop versions of Linux have it.
-
-1. Connect the Ethernet cable from your computer to the Pi.
+1. Connect your computer to the Pi via Ethernet.
 2. Open a terminal and list the network devices:
 
    ```bash
@@ -70,26 +65,17 @@ These steps use nmcli, the command line tool of NetworkManager. Most desktop ver
    nmcli connection up dpea-pi
    ```
 
-{: .note }
-If your computer does not have nmcli, run `sudo ip addr add 172.17.21.1/22 dev enp3s0` with your device name. This address only stays until you restart the computer.
-
 ## Check the connection
 
-1. Make sure that the Pi has power. Wait about one minute for it to start.
-2. Open a terminal. On Windows, open PowerShell.
-3. Ping the Pi:
+Ping the Pi via your terminal:
 
-   ```bash
-   ping 172.17.21.2
-   ```
+```bash
+ping 172.17.21.2
+```
 
-4. Look for replies that show a time, for example time=1.8 ms. On macOS and Linux, press Ctrl + C to stop the ping.
+Replies with a time show that the connection works.
 
-If you see Request timed out or no replies, check the cable and the values. Make sure that you changed the adapter that the cable connects to.
-
-## Use the port on a normal network again
-
-The manual address stays on that port or adapter. To use the port on a normal network, change the setting back:
+## Undo the change
 
 - **macOS:** Set **Configure IPv4** to **Using DHCP**.
 - **Windows:** Set **IP assignment** to **Automatic (DHCP)**.

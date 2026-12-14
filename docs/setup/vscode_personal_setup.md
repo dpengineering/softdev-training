@@ -8,7 +8,7 @@ nav_order: 4
 
 <iframe width="720" height="405" src="https://www.youtube.com/embed/tE2cVbgEUyg" frameborder="0" allowfullscreen></iframe>
 
-This page sets up VS Code so that the Run button runs your code on a Raspberry Pi. The code stays on your computer. VS Code copies each file to the Pi when you save it.
+This page sets up VS Code so that you edit code on your computer and run it on a Raspberry Pi.
 
 {: .warning }
 This page is for your own computer. On a DPEA workstation, use [PyCharm Remote Development Setup](../deploying_pi/pycharm_remote_setup.html).
@@ -73,7 +73,7 @@ The examples use 172.17.21.2 and `<project_name>`. Type your address and the nam
 
 Open the Command Palette and run SFTP: Sync Local -> Remote.
 
-After this, the extension uploads a file when you save it. Run the sync again after a git pull or a branch change.
+Run it again after a git pull or a branch change.
 
 ## 6. Add the Run button
 

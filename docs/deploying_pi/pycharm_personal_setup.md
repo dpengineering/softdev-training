@@ -28,76 +28,63 @@ This page is for your own computer. It does not work on the DPEA workstations. O
 
 ## 1. Find the Pi's address
 
-- **Ethernet cable:** If your computer connects to the Pi with a cable, the host is always 172.17.21.2.
-- **Wi-Fi:** The address is different for each Pi. Find it on the Pi dashboard, as shown in [Find Your Raspberry Pi's IP Address](pycharm_remote_setup.html#step-2-find-your-raspberry-pis-ip-address). If you cannot find it, ask a mentor or another student.
+- **Ethernet cable:** 172.17.21.2
+- **Wi-Fi:** See [Find Your Raspberry Pi's IP Address](pycharm_remote_setup.html#step-2-find-your-raspberry-pis-ip-address).
 
-The username is always pi.
+The username is pi.
 
 ## 2. Add an SSH interpreter
 
-The interpreter tells PyCharm which Python runs your code. You want the Python on the Pi, not the one on your computer.
-
-1. Open Settings. On macOS, press Cmd + , (comma). On Windows, press Ctrl + Alt + S.
-2. Go to **Python > Interpreter**.
-3. Click **Add Interpreter**, then choose **On SSH**.
-4. Select **New**. Type the Pi's address in **Host** and pi in **Username**. Leave **Port** at 22.
+1. Open Settings and go to **Python > Interpreter**.
+2. Click **Add Interpreter**, then choose **On SSH**.
+3. Select **New**. Type the Pi's address in **Host** and pi in **Username**.
 
    ![SSH host and username](images/PyCharmSSHHost.png)
 
-5. Click **Next**. If PyCharm asks for a password, type the Pi password.
-6. Wait for PyCharm to connect and inspect the Pi. Click **Next** after each step finishes.
-7. On the last step, select **Generate new** and set **Type** to **uv**. Leave **Python version** at **Default**.
-8. Change **Location** to a folder next to where your code goes on the Pi. For dpealings, use /home/pi/src/dpealings/.venv.
+4. Click **Next** and type the Pi password.
+5. Click **Next** after each step finishes.
+6. On the last step, select **Generate new** and set **Type** to **uv**.
+7. Set **Location** to `/home/pi/src/<project_name>/.venv`.
 
    ![uv environment on the Pi](images/PyCharmUvEnvironment.png)
 
    {: .note }
-   The video uses a folder with no .venv on the end. Add .venv so that uv run and PyCharm use the same environment.
+   The video uses a folder with no .venv on the end. Add .venv.
 
-9. Click **Create**. PyCharm makes the environment and installs the dependencies. This can take a few minutes.
-10. Click **OK** to close Settings.
+8. Click **Create**, then **OK**.
 
 ## 3. Name the SSH connection (optional)
 
-PyCharm saved the connection from step 2. A name helps you find it later.
-
 1. Open Settings and go to **Tools > SSH Configurations**.
-2. Select the connection to your Pi. Give it a name, for example wired-pi.
+2. Select the connection to your Pi and give it a name, for example wired-pi.
 3. Click **OK**.
 
 ## 4. Map your folder to the Pi
 
-The deployment settings tell PyCharm where your code goes on the Pi.
-
 1. Open Settings and go to **Build, Execution, Deployment > Deployment**.
-2. Select the server for your Pi. On the **Connection** tab, make sure **SSH configuration** is the one from step 3.
-3. Open the **Mappings** tab. **Local path** is your project folder.
-4. PyCharm sets **Deployment path** to a folder in /tmp. The Pi deletes /tmp when it restarts, so change it. Click the folder icon and choose /home/pi/src/dpealings.
+2. On the **Connection** tab, set **SSH configuration** to the one from step 3.
+3. On the **Mappings** tab, set **Deployment path** to `/home/pi/src/<project_name>`.
 
    ![Deployment path on the Pi](images/PyCharmDeploymentMappings.png)
 
-5. Open the **Excluded Paths** tab. Click **Add excluded path** and choose your local .venv folder. Your computer's environment does not work on the Pi, and it is slow to upload.
-6. Click **OK**.
+4. On the **Excluded Paths** tab, add your local .venv folder.
+5. Click **OK**.
 
 ## 5. Upload the code
 
-1. In the Project panel, right-click the project folder.
-2. Choose **Deployment > Upload to** your Pi.
-3. Wait for the File Transfer panel to say the upload finished.
-4. Open **Tools > Deployment** and make sure **Automatic Upload** is checked. PyCharm then uploads each file when you save it.
+1. Right-click the project folder and choose **Deployment > Upload to** your Pi.
+2. Open **Tools > Deployment** and check **Automatic Upload**.
 
 ## 6. Make a run configuration
-
-A run configuration lets you click Run instead of typing a command on the Pi.
 
 1. Click the configuration menu at the top right, then **Edit Configurations**.
 2. Click **+** and choose **Python**.
 3. Set these fields:
-   - **Name:** dpealings
+   - **Name:** the name of your project
    - **Interpreter:** the SSH interpreter from step 2
-   - **Script:** dpealings/run.py in your local project
+   - **Script:** the script to run. For DPEAlings, use dpealings/run.py.
    - **Working directory:** your local project folder
-   - **Path mappings:** your local project folder mapped to /home/pi/src/dpealings
+   - **Path mappings:** your local project folder mapped to `/home/pi/src/<project_name>`
 4. Click **Modify options** and turn on **Run with uv run**.
 
    ![Run configuration](images/PyCharmRunConfiguration.png)
@@ -106,6 +93,4 @@ A run configuration lets you click Run instead of typing a command on the Pi.
 
 ## 7. Run it
 
-1. Click the green Run button.
-2. Look at the first line of the Run panel. It shows ssh:// and the Pi's address. This tells you the code ran on the Pi.
-3. If an exercise fails its check, fix the file and save it. PyCharm uploads the change. Click Run again.
+Click the green Run button.
