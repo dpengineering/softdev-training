@@ -36,12 +36,13 @@ This page gives the Ethernet port of your computer the address 172.17.21.1, so t
 1. Connect your computer to the Pi via Ethernet.
 2. Open **Settings > Network & internet > Ethernet**.
 3. If you see more than one Ethernet adapter, click the one that connects to the Pi.
-4. Change **Automatic (DHCP)** to **Manual**.
-5. Turn on **IPv4**.
-6. Type 172.17.21.1 in **IP address**.
-7. Type 255.255.252.0 in **Subnet mask**. If the box has the name **Subnet prefix length**, type 22.
-8. Leave **Gateway** and **Preferred DNS** empty.
-9. Click **Save**.
+4. Find **IP assignment** and click **Edit**.
+5. Change **Automatic (DHCP)** to **Manual**.
+6. Turn on **IPv4**.
+7. Type 172.17.21.1 in **IP address**.
+8. Type 255.255.252.0 in **Subnet mask**. If the box has the name **Subnet prefix length**, type 22.
+9. Leave **Gateway** and **Preferred DNS** empty.
+10. Click **Save**.
 
 ## Linux
 
