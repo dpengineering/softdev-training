@@ -1,6 +1,7 @@
 ---
 title: PyCharm Setup on Your Own Computer
-nav_order: 16
+parent: Setup
+nav_order: 3
 ---
 
 # PyCharm Setup on Your Own Computer
@@ -19,14 +20,14 @@ This page is for your own computer. It does not work on the DPEA workstations. O
 
 ## What you need
 
-- PyCharm Professional, a Pro trial, or a student license. Remote interpreters over SSH are a Pro feature. VS Code can do the same thing with its Remote SSH extension.
+- PyCharm Professional, a Pro trial, or a student license. Remote interpreters over SSH are a Pro feature. If you do not have Pro, use [VS Code Setup on Your Own Computer](../setup/vscode_personal_setup.html).
 - A Pi that runs the DPEA image. See [Flash the SD Card](flash_sd_card.html).
 - Your project open in PyCharm. The examples on this page use the [dpealings](https://github.com/dpengineering/dpealings) repo.
 - The Pi password, or an SSH key that is already on the Pi. Ask a mentor for the password.
 
 ## 1. Find the Pi's address
 
-- **Ethernet cable:** If your computer connects to the Pi with a cable, the host is always 172.17.21.2.
+- **Ethernet cable:** If your computer connects to the Pi with a cable, the host is always 172.17.21.2. First do [Set Your Ethernet IP Address](../setup/ethernet_ip.html).
 - **Wi-Fi:** The address is different for each Pi. Find it on the Pi dashboard, as shown in [Find Your Raspberry Pi's IP Address](pycharm_remote_setup.html#step-2-find-your-raspberry-pis-ip-address). If you cannot find it, ask a mentor or another student.
 
 The username is always pi.

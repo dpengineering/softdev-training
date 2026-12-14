@@ -1,6 +1,7 @@
 ---
 title: PyCharm Remote Development Setup
-nav_order: 15
+parent: Setup
+nav_order: 2
 ---
 
 # Setting Up PyCharm for Remote Raspberry Pi Development
