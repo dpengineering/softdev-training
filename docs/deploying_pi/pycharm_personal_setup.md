@@ -18,7 +18,7 @@ The video and the screenshots show DPEAlings as a folder in the DPEA_DPi repo. D
 {: .warning }
 This page is for your own computer. It does not work on the DPEA workstations. On a workstation, use [PyCharm Remote Development Setup](pycharm_remote_setup.html).
 
-## What you need
+## Prerequisites
 
 - PyCharm Professional, a Pro trial, or a student license. Remote interpreters over SSH are a Pro feature. If you do not have Pro, use [VS Code Setup on Your Own Computer](../setup/vscode_personal_setup.html).
 - A Pi that runs the DPEA image. See [Flash the SD Card](flash_sd_card.html).
