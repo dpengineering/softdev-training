@@ -12,8 +12,6 @@ nav_order: 4
 
 This page sets up VS Code so that the Run button runs your code on a Raspberry Pi. VS Code keeps the code on your computer. When you save a file, VS Code copies it to the Pi. When you click Run, the Pi runs the code with its own Python and hardware.
 
-Git stays on your computer. The Pi only runs the code.
-
 Use this setup for any project that must run on the Pi, for example [DPEAlings](https://github.com/dpengineering/dpealings) or an exhibit.
 
 {: .warning }
@@ -22,7 +20,7 @@ This page is for your own computer. It does not work on the DPEA workstations. O
 {: .note }
 This page does not use the Remote - SSH extension. That extension keeps the code on the Pi, so Git must also run on the Pi.
 
-## What you need
+## Prerequisites
 
 - [VS Code](https://code.visualstudio.com/) with the Python extension from Microsoft.
 - A Pi that runs the DPEA image. See [Flash the SD Card](../deploying_pi/flash_sd_card.html).
@@ -52,10 +50,10 @@ This step makes sure that your computer can reach the Pi. It also makes the fold
 
 3. If the terminal asks "Are you sure you want to continue connecting?", type yes and press Enter.
 4. Type the Pi password and press Enter. The characters do not show while you type.
-5. Make the folder for your code:
+5. Make the folder for your code. Type the name of your project in place of `<project_name>`. The examples on this page use dpealings.
 
    ```bash
-   mkdir -p /home/pi/src/dpealings
+   mkdir -p /home/pi/src/<project_name>
    ```
 
 6. Leave the Pi:
@@ -99,7 +97,7 @@ More than one extension has the name SFTP. Make sure that the publisher is Natiz
 | Setting | What it does |
 |:--|:--|
 | host | The address of the Pi. |
-| remotePath | The folder on the Pi that gets your code. Do not use /tmp. The Pi deletes /tmp when it restarts. |
+| remotePath | The folder on the Pi that gets your code. Use the folder from step 2. Do not use /tmp. The Pi deletes /tmp when it restarts. |
 | uploadOnSave | Copies a file to the Pi each time you save it. |
 | ignore | Files and folders that stay on your computer. The .venv folder of your computer does not work on the Pi, and it is slow to upload. |
 
