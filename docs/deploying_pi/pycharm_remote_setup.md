@@ -146,14 +146,14 @@ PyCharm will now create the virtual environment and automatically upload your lo
 
 ## Step 6: Run Your Code Remotely
 
-1. In the **Project** panel on the left, locate your main runner or script file (e.g., `dpealings/run.py`).
+1. In the **Project** panel on the left, locate your main runner or script file (e.g., `run.py`).
 
 2. Right-click the file and select **Run 'run'**, or open the file and click the green **Play (`▶`)** button in the top-right toolbar.
 
 3. Check the **Run** console output at the bottom of the screen. The top line should confirm execution via SSH on the Pi and look something like:
 
    ```
-   ssh://pi@10.107.200.31:22/home/pi/.virtualenvs/dpealings/bin/python -u /home/pi/training-pi/dpealings/run.py
+   ssh://pi@10.107.200.31:22/home/pi/.virtualenvs/dpealings/bin/python -u /home/pi/training-pi/run.py
    
    ```
 

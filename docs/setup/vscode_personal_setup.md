@@ -93,7 +93,7 @@ Run it again after a git pull or a branch change.
    }
    ```
 
-2. Change main.py to the script that you want to run. For DPEAlings, use dpealings/run.py.
+2. Change main.py to the script that you want to run. For DPEAlings, use run.py.
 
 {: .tip }
 For a Kivy app, put DISPLAY=:0 before uv run.

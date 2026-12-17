@@ -13,7 +13,7 @@ This page sets up PyCharm so that the Run button runs your code on a Raspberry P
 Use this setup for any project that must run on the Pi, for example [DPEAlings](https://github.com/dpengineering/dpealings) or an exhibit.
 
 {: .note }
-The video and the screenshots show DPEAlings as a folder in the DPEA_DPi repo. DPEAlings now has its own repo. Where they show DPEA_DPi, use dpealings.
+The video and the screenshots show DPEAlings as a folder in the DPEA_DPi repo. DPEAlings now has its own repo, and run.py is at its root. Where they show DPEA_DPi, use dpealings. Where they show dpealings/run.py, use run.py.
 
 {: .warning }
 This page is for your own computer. It does not work on the DPEA workstations. On a workstation, use [PyCharm Remote Development Setup](pycharm_remote_setup.html).
@@ -82,7 +82,7 @@ The username is pi.
 3. Set these fields:
    - **Name:** the name of your project
    - **Interpreter:** the SSH interpreter from step 2
-   - **Script:** the script to run. For DPEAlings, use dpealings/run.py.
+   - **Script:** the script to run. For DPEAlings, use run.py.
    - **Working directory:** your local project folder
    - **Path mappings:** your local project folder mapped to `/home/pi/src/<project_name>`
 4. Click **Modify options** and turn on **Run with uv run**.
